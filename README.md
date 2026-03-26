@@ -15,9 +15,18 @@ All through Telegram, stored in Notion, powered by Claude with a customizable pe
 
 1. Read **SETUP.md** for step-by-step instructions (~1-2 hours)
 2. Follow **DAILY_ROUTINE_FRAMEWORK.md** to understand how it works
-3. Use **NOTION_INTEGRATION.md** to set up your databases
+3. **Copy the Notion template databases** (see below)
 4. Customize **memory/telegram_operating_manual.md** for your needs
 5. Deploy using Claude Code or your automation tool of choice
+
+## Notion Templates
+
+Ready-to-use Notion database templates. Click the links below and select "Duplicate" to copy to your workspace:
+
+- **[Daily Goals Database Template](https://www.notion.so/08eb69ce930783d48861812f05d1c540?v=31fb69ce93078377871b08b25c0a0e65&source=copy_link)** — Logs daily focus, gratitude, energy, and reflections
+- **[Notes Database Template](https://www.notion.so/ba4b69ce930782de9932017f4b4376d4?v=d9fb69ce9307836a9e15088bbd61ff26&source=copy_link)** — Brain dump of daily notes and tasks
+
+Once copied, use the database IDs in your `telegram_operating_manual.md` configuration.
 
 ## Key Features
 
