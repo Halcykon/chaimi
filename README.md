@@ -1,4 +1,4 @@
-# Personal AI Journal & Goal Tracking System (via Claude Channel: Telegram + Notion MCP)
+# Your Personal AI Daily Journal & Goal Tracking System
 
 A complete template for building a Telegram-based personal journal, note-taking system, and daily goal tracker powered by Claude AI, Notion, and automated scheduling.
 
